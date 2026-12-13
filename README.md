@@ -1,39 +1,32 @@
-<p align="center">
-  <img src="assets/profile-banner.png" alt="Vivek Sarathe · Full-stack & backend" width="900">
-</p>
+<a href="https://vivekportfolio-omega.vercel.app/">
+  <img src="assets/ember-bay.png" width="100%" alt="Vivek Sarathe · Full-stack developer · Explore my interactive portfolio, Ember Bay">
+</a>
 
 <p align="center">
-  <strong>I build full-stack apps and the systems behind them.</strong><br>
-  Computer Science & AI at Scaler School of Technology · Bengaluru
+  <strong>Computer Science &amp; AI at Scaler School of Technology · Bengaluru</strong><br>
+  <a href="https://vivekportfolio-omega.vercel.app/">Play Ember Bay</a> &nbsp; · &nbsp;
+  <a href="https://github.com/viveksarathe/portfolio">Portfolio source</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/viveksarathe/">LinkedIn</a>
 </p>
 
-<p align="center">
-  <a href="https://vivekportfolio-omega.vercel.app/"><strong>Portfolio ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/viveksarathe/"><strong>LinkedIn ↗</strong></a>
-</p>
+I build web apps and work on the parts that have to hold up when a payment arrives twice, a worker crashes, or a connection drops.
 
-## What I’ve built
+## Selected projects
 
-### 🛒 Sahuji Papad
-A live storefront I built end to end, from the product catalog and admin dashboard to Razorpay checkout. A signed webhook can confirm a captured payment even if the customer closes the browser.
+| Project | What I worked on |
+| --- | --- |
+| [**Sahuji Papad**](https://github.com/viveksarathe/sahujipapad) | I built the storefront and admin dashboard. Signed Razorpay webhooks confirm payments even after checkout closes, and repeat events leave inventory intact.<br>[Live store](https://sahujipapad.com/) · [Payment pull request](https://github.com/viveksarathe/sahujipapad/pull/2) |
+| [**DevForge Recovery Console**](https://github.com/viveksarathe/devforge-key-identity-guard) | My team built a demo that interrupts key rotation, restarts the worker, and checks which key survived and whether revoked devices stayed blocked.<br>[Recovery walkthrough](https://github.com/viveksarathe/devforge-key-identity-guard#two-minute-recovery-demo) |
+| [**Scaler Bus**](https://github.com/viveksarathe/Scaler-bus-app) | A campus bus tracker with live locations, arrival estimates, and separate views for students, drivers, and admins.<br>[Watch the demo](https://www.loom.com/share/0df28d0521504cac85128895d81e194e) |
 
-[Visit the store](https://sahujipapad.com/) · [Read the payment PR](https://github.com/viveksarathe/sahujipapad/pull/2) · [Source](https://github.com/viveksarathe/sahujipapad)
+## More builds
 
-### 🔐 DevForge Recovery Console
-Built with team LLOQ for DevForge Track 4. The demo interrupts a key rotation mid-flight, restarts the worker, and shows which key version survived and whether device revocation still holds.
+- [**YAML Orchestrator**](https://github.com/viveksarathe/YAML-based-Multi-Agent-AI-orchestrator-Engine) runs AI agents in sequence or in parallel from a YAML file.
+- [**Focusa**](https://github.com/viveksarathe/focusa-app) uses WebSockets to keep study rooms and focus timers in sync.
+- [**Java Shell**](https://github.com/viveksarathe/shell-java) parses commands and supports pipes and I/O redirection.
 
-[Try the recovery walkthrough](https://github.com/viveksarathe/devforge-key-identity-guard#two-minute-recovery-demo) · [Source](https://github.com/viveksarathe/devforge-key-identity-guard)
+## Toolbox
 
-### 🚌 Scaler Bus
-A campus transport app that streams bus locations and arrival estimates, with separate views for students, drivers, and admins.
-
-[Watch the demo](https://www.loom.com/share/0df28d0521504cac85128895d81e194e) · [Source](https://github.com/viveksarathe/Scaler-bus-app)
-
-## More projects
-
-- [YAML Orchestrator](https://github.com/viveksarathe/YAML-based-Multi-Agent-AI-orchestrator-Engine) runs multi-agent workflows defined in YAML.
-- [Focusa](https://github.com/viveksarathe/focusa-app) combines focus timers and study rooms with live WebSocket updates.
-- [Java Shell](https://github.com/viveksarathe/shell-java) implements command parsing, pipes, and I/O redirection.
-
-**Tools I use** · JavaScript · React · Node.js · Express · MongoDB · Python · FastAPI · Java
+**Languages** &nbsp; `JavaScript` `Python` `Java` `C++` `SQL`  
+**Web** &nbsp; `React` `Vue` `Node.js` `Express` `Flask` `FastAPI`  
+**Data & jobs** &nbsp; `MongoDB` `SQLite` `Redis` `Celery`
