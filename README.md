@@ -1,10 +1,10 @@
-<a href="https://vivekportfolio-omega.vercel.app/">
+<a href="https://viveksarathe.tech/">
   <img src="assets/ember-bay.png" width="100%" alt="Vivek Sarathe · Full-stack developer · Explore my interactive portfolio, Ember Bay">
 </a>
 
 <p align="center">
   <strong>Computer Science &amp; AI at Scaler School of Technology · Bengaluru</strong><br>
-  <a href="https://vivekportfolio-omega.vercel.app/">Play Ember Bay</a> &nbsp; · &nbsp;
+  <a href="https://viveksarathe.tech/">Play Ember Bay</a> &nbsp; · &nbsp;
   <a href="https://github.com/viveksarathe/portfolio">Portfolio source</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/viveksarathe/">LinkedIn</a>
 </p>
